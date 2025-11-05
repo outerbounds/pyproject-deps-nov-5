@@ -1,12 +1,13 @@
 from metaflow import FlowSpec, step
+from obproject import ProjectFlow
 
-class TestFlow(FlowSpec):
+# @pypi_base(packages={"numpy": ">=2.3.4"})
+class TestFlow(ProjectFlow):
 
-    # @pypi(packages={"numpy": ""})
     @step
     def start(self):
         import numpy as np
-        
+
         self.n = np.array([1, 2, 3])
         self.next(self.end)
 

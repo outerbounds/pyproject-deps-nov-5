@@ -206,19 +206,17 @@ wheels = [
 ]
 
 [[package]]
-name = "min-toml"
+name = "mintoml"
 version = "0.0.1"
 source = { virtual = "." }
 dependencies = [
     { name = "numpy" },
-    { name = "ob-project-utils" },
     { name = "outerbounds" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "numpy", specifier = ">=2.3.4" },
-    { name = "ob-project-utils", specifier = ">=0.1.45" },
     { name = "outerbounds", specifier = ">=0.10.20" },
 ]
 
@@ -322,18 +320,6 @@ wheels = [
 ]
 
 [[package]]
-name = "ob-project-utils"
-version = "0.1.45"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "requests" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/d1/af/d17b9929706cd338e6e123489478211807aef0b879cf48d6f08c14b416e3/ob_project_utils-0.1.45.tar.gz", hash = "sha256:8a2cf75794621135edb83b45503115ca747a46394d94cfe119443792f78af827", size = 544168 }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/e7/4b/06de16a25124486dc7ddffc7aad62ee3cb0b4ced652c7c905d334c121b02/ob_project_utils-0.1.45-py3-none-any.whl", hash = "sha256:9a2096bf84a52ac66f2c15419c498a22ffca1a12f9af6ab57d9412c1fa659bfe", size = 547440 },
-]
-
-[[package]]
 name = "outerbounds"
 version = "0.10.23"
 source = { registry = "https://pypi.org/simple" }
@@ -343,7 +329,6 @@ dependencies = [
     { name = "ob-metaflow" },
     { name = "ob-metaflow-extensions" },
     { name = "ob-metaflow-stubs" },
-    { name = "ob-project-utils" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b4/81/d2f3f1704205a6f329363f5aea996014722dff983298a8d659cca5747578/outerbounds-0.10.23-py3-none-any.whl", hash = "sha256:4ecd3391acbcbea63b0a2b3d5c495fde1b794d96891a5c8901746a98f704aff3", size = 311514 },

@@ -1,9 +1,9 @@
 [project]
-name = "min-toml"
-version = "0.0.1"
+name = "mintoml"
+version = "0.1.0"
 description = "Minimal test case for toml'ing with Outerbounds projects."
 dependencies = [
     "numpy>=2.3.4",
-    "outerbounds>=0.10.20",
-    "ob-project-utils>=0.1.45"
+    "outerbounds>=0.10.20"
 ]
+requires-python = "3.12"
